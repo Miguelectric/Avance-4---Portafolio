@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio — Miguel Ángel Solís García</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+  <header data-aos="fade-down">
+    <h1>Portafolio</h1>
+    <nav>
+      <a href="#projects">Proyectos</a>
+      <a href="#about">Sobre mí</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" data-aos="zoom-in">
+    <h2>Hola, soy Miguel Ángel</h2>
+    <p>Este es mi portafolio profesional donde muestro mis proyectos públicos.</p>
+  </section>
+
+  <section id="projects" class="projects-section" data-aos="fade-up">
+    <h2>Mis Proyectos</h2>
+    <div id="projectsContainer" class="projects-grid"></div>
+  </section>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content" data-aos="zoom-in">
+      <span id="closeModal" class="close">&times;</span>
+
+      <h2 id="modalTitle"></h2>
+
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper" id="swiperImages"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+      <p id="modalDescription"></p>
+      <p><strong>Tecnologías:</strong> <span id="modalTech"></span></p>
+
+      <a id="modalRepo" href="#" target="_blank" class="btn-link">Ver repositorio</a>
+    </div>
+  </div>
+
+  <section id="about" class="about-section" data-aos="fade-up">
+    <h2>Sobre mí</h2>
+    <p>Soy estudiante de ITSON y apasionado por el desarrollo de software, la tecnología y la creación de proyectos funcionales y bien diseñados.</p>
+  </section>
+
+  <section id="contact" class="contact-section" data-aos="fade-up">
+    <h2>Contacto</h2>
+    <p>Puedes encontrarme en mis redes o enviarme un correo:</p>
+
+    <ul class="contact-list">
+      <li><a href="mailto:miguelangelsoga@gmail.com">✉ miguelangelsoga@gmail.com</a></li>
+      <li><a href="https://www.facebook.com/miguel.angel.solis.garcia.2025" target="_blank">Facebook</a></li>
+      <li><a href="https://www.instagram.com/miguel_angel_soga16/" target="_blank">Instagram</a></li>
+      <li><a href="https://github.com/Miguelectric" target="_blank">GitHub</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Miguel Ángel Solís García — Portafolio
+  </footer>
+
+  <script src="script.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script>
+    AOS.init({ duration: 1000, once: true });
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+:root {
+  --bg: #0a0a0a;
+  --card: #111;
+  --text: #e8e8e8;
+  --accent: #00eaff;
+  --shadow: rgba(0, 238, 255, 0.25);
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  background: #000;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 0 20px var(--shadow);
+}
+
+.project-card img {
+  width: 100%;
+  height: 230px; 
+  border-radius: 12px;
+  object-fit: cover; 
+  background: #0a0a0a;
+}
+
+
+nav a {
+  margin-left: 18px;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  padding: 100px 30px;
+  text-align: center;
+  background: linear-gradient(135deg, #001219, #000);
+  color: var(--accent);
+}
+
+.projects-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+  margin-top: 30px;
+}
+
+.project-card {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px var(--shadow);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px var(--accent);
+}
+
+.project-card img {
+  width: 100%;
+  height: 170px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.project-card button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: var(--accent);
+  color: #000;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.project-card button:hover {
+  opacity: 0.8;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: var(--card);
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 550px;
+  text-align: center;
+  color: var(--text);
+  box-shadow: 0 0 20px var(--accent);
+}
+
+.close {
+  float: right;
+  font-size: 25px;
+  cursor: pointer;
+  color: var(--accent);
+}
+
+.modal-content img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* CONTACTO */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.contact-list li {
+  margin: 8px 0;
+}
+
+.contact-list a {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 18px;
+}
+
+footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  color: var(--accent);
+  box-shadow: 0 -5px 20px var(--shadow);
+}
